@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi my name is Milosh, I am a cybersecurity student looking to enhance my skills and further develop each and every day.
 
 <!--
 **mi-losh/mi-losh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
